@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://www.anapaulaamaral.adv.br/triagem-piso.html">
+<title>Análise da vida funcional: piso do magistério | Ana Paula Amaral Advocacia</title>
+<meta name="description" content="Triagem para professores da rede estadual de São Paulo sobre o piso do magistério. Informe sua situação funcional para que ela seja analisada individualmente.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><img src="monograma.svg" alt="Monograma APA, balança da justiça"></span>
+      <span class="brand-text">Ana Paula Amaral<small>Advocacia · OAB/SP 397.623</small></span>
+    </a>
+    <nav class="site-nav">
+      <a href="index.html">Início</a>
+      <a href="atuacao.html">Atuação</a>
+      <a href="simuladores.html">Simuladores</a>
+      <a href="blog.html">Blog</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<section class="secao">
+  <div class="container">
+    <h2>Análise da vida funcional: piso do magistério</h2>
+    <div class="filete pre-grow"></div>
+    <p style="max-width:640px">Triagem para professores da rede estadual de São Paulo. As respostas servem apenas para organizar a análise da sua situação funcional, que é individual. Nenhuma resposta garante direito ou resultado, e o retorno, em geral, é feito pelo WhatsApp.</p>
+
+    <form class="formulario" id="form-piso" novalidate>
+      <label for="regime">Em qual regime você está hoje?</label>
+      <select id="regime" required>
+        <option value="">Selecione</option>
+        <option>Faixas e níveis (LC 836/97)</option>
+        <option>Subsídio (LC 1.374/2022)</option>
+        <option>Não sei</option>
+      </select>
+
+      <label for="categoria">Qual é a sua categoria?</label>
+      <select id="categoria" required>
+        <option value="">Selecione</option>
+        <option>PEB I</option>
+        <option>PEB II</option>
+        <option>Outra ou não sei</option>
+      </select>
+
+      <label for="faixa">Faixa e nível hoje <span class="opc">(se não souber, escreva "não sei")</span></label>
+      <input type="text" id="faixa" required>
+
+      <label for="ingresso">Ano de ingresso na rede estadual</label>
+      <input type="text" id="ingresso" inputmode="numeric" maxlength="4" required>
+
+      <label for="situacao">Qual é a sua situação funcional?</label>
+      <select id="situacao" required>
+        <option value="">Selecione</option>
+        <option>Titular de cargo (efetivo)</option>
+        <option>Outra situação ou não sei</option>
+      </select>
+
+      <label for="acao">Você já tem ação judicial sobre o piso ou a equivalência salarial?</label>
+      <select id="acao" required>
+        <option value="">Selecione</option>
+        <option>Sim</option>
+        <option>Não</option>
+        <option>Não sei</option>
+      </select>
+
+      <label for="nome">Seu nome</label>
+      <input type="text" id="nome" autocomplete="name" required>
+
+      <label for="whats">Seu WhatsApp com DDD</label>
+      <input type="tel" id="whats" autocomplete="tel" placeholder="(17) 99999-9999" required>
+
+      <div class="isca" aria-hidden="true"><label for="site">Não preencha este campo</label><input type="text" id="site" tabindex="-1" autocomplete="off"></div>
+
+      <label class="consent"><input type="checkbox" id="lgpd" required>
+        <span>Concordo que meus dados sejam usados apenas para analisar a minha situação funcional e para contato por WhatsApp, conforme a LGPD.</span></label>
+
+      <button type="submit" class="botao" id="enviar">Enviar</button>
+      <p class="aviso-form" id="aviso-form" role="alert" hidden></p>
+      <p class="nota-lgpd">Pedimos apenas o essencial. Não envie documentos ou dados sensíveis por aqui. Se forem necessários, combinaremos o envio por canal adequado durante o atendimento. As respostas são recebidas por meio do Google Formulários e acessadas apenas pelo escritório.</p>
+    </form>
+
+    <div class="sucesso" id="sucesso" hidden>
+      <h3>Obrigada! Recebemos suas informações.</h3>
+      <p>A análise da sua situação funcional é individual e, se for o caso, entraremos em contato pelo WhatsApp. Este formulário não garante direito nem resultado.</p>
+      <p><a class="voltar-site" href="blog/tema-1218-stf-piso-magisterio.html">Ler o artigo sobre o Tema 1218 →</a></p>
+    </div>
+
+    <p style="margin-top:40px">Se preferir, escreva direto: <a href="mailto:anapl.amaral@adv.oabsp.org.br" style="border-bottom:1px solid #B07A5A">anapl.amaral@adv.oabsp.org.br</a></p>
+  </div>
+</section>
+
+<style>
+.formulario .opc { text-transform: none; letter-spacing: 0; font-size: 12px; color: #6b6560; }
+.formulario .consent { display: flex; gap: 12px; align-items: flex-start; text-transform: none; letter-spacing: 0; font-size: 14px; color: var(--graphite); margin-top: 28px; }
+.formulario .consent input { width: auto; margin-top: 3px; flex: 0 0 auto; }
+.formulario .isca { position: absolute; left: -9999px; height: 0; overflow: hidden; }
+.aviso-form { color: #8B3A2E; font-size: 14px; margin-top: 14px; }
+.sucesso { max-width: 640px; margin-top: 30px; padding: 26px; background: var(--champagne); }
+.sucesso h3 { margin: 0 0 10px; }
+</style>
+
+<div class="voltar-secao">
+  <div class="container">
+    <a href="index.html" class="voltar-site">← Voltar ao início</a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Ana Paula Amaral de Oliveira · Advocacia</p>
+    <p class="oab">OAB/SP 397.623</p>
+    <div class="canais">
+      <a href="https://wa.me/5517997452389?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20jur%C3%ADdico.">WhatsApp</a>
+      <a href="mailto:anapl.amaral@adv.oabsp.org.br">E-mail</a>
+      <a href="https://www.anapaulaamaral.adv.br">anapaulaamaral.adv.br</a>
+      <a href="https://www.instagram.com/anapaulaamaral.adv/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</footer>
+
+<a class="whats-flutuante" href="https://wa.me/5517997452389?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20jur%C3%ADdico." aria-label="Falar pelo WhatsApp" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" fill="none" stroke="#E9DDD1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+  </svg>
+</a>
+
+<script src="interacoes.js" defer></script>
+
+<script>
+(function () {
+  var ACTION = 'https://docs.google.com/forms/d/e/1FAIpQLSczI8nTUsWa9shtdCcT-RiTdMaQp3B30y8Ejl-1UZZDx1AO8Q/formResponse';
+  var CAMPOS = {
+    regime: 'entry.720054921', categoria: 'entry.1213490962', faixa: 'entry.1946817439',
+    ingresso: 'entry.545552257', situacao: 'entry.1826510086', acao: 'entry.600787106',
+    nome: 'entry.1002329551', whats: 'entry.158833188'
+  };
+  var CONSENT = 'entry.1538403586';
+  var CONSENT_TXT = 'Concordo que meus dados sejam usados apenas para analisar a minha situação funcional e para contato por WhatsApp, conforme a LGPD.';
+  var form = document.getElementById('form-piso');
+  var aviso = document.getElementById('aviso-form');
+  var botao = document.getElementById('enviar');
+  function erro(msg) { aviso.textContent = msg; aviso.hidden = false; }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    aviso.hidden = true;
+    if (document.getElementById('site').value) { return; }
+    var dados = new URLSearchParams();
+    for (var id in CAMPOS) {
+      var el = document.getElementById(id);
+      var val = el.value.trim();
+      if (!val) { el.focus(); return erro('Preencha todos os campos para enviar.'); }
+      dados.append(CAMPOS[id], val);
+    }
+    if (!/^\d{4}$/.test(document.getElementById('ingresso').value.trim())) { document.getElementById('ingresso').focus(); return erro('Informe o ano de ingresso com 4 dígitos, por exemplo 2008.'); }
+    if (document.getElementById('whats').value.replace(/\D/g, '').length < 10) { document.getElementById('whats').focus(); return erro('Informe o WhatsApp com DDD.'); }
+    if (!document.getElementById('lgpd').checked) { return erro('Para enviar, é preciso concordar com o uso dos dados.'); }
+    dados.append(CONSENT, CONSENT_TXT);
+    botao.disabled = true; botao.textContent = 'Enviando...';
+    fetch(ACTION, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: dados.toString() })
+      .then(function () {
+        form.hidden = true;
+        document.getElementById('sucesso').hidden = false;
+        document.getElementById('sucesso').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      })
+      .catch(function () {
+        botao.disabled = false; botao.textContent = 'Enviar';
+        erro('Não foi possível enviar agora. Tente novamente ou fale pelo WhatsApp, no botão no canto da tela.');
+      });
+  });
+})();
+</script>
+
+</body>
+</html>

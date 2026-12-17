@@ -1,0 +1,51 @@
+name: Blog semanal
+on:
+  schedule:
+    - cron: '0 12 * * 1'
+    - cron: '37 12 * * 1'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/blog.yml', '.github/blog.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: blog-semanal
+  cancel-in-progress: false
+jobs:
+  publicar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar edição e validar a fila
+        env:
+          QUEUE: ${{ secrets.APA_BLOG_2026_12 }}
+        run: |
+          set -euo pipefail
+          file=$(python3 .github/blog.py)
+          if [[ -z "$file" ]]; then
+            echo "Nenhuma edição pendente."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$file" blog.html sitemap.xml
+          git diff --cached --check
+          git commit -m "Blog semanal - $file"
+          git push origin HEAD:main
+          echo "PAGE=$file" >> "$GITHUB_ENV"
+      - name: Conferir o site publicado
+        run: |
+          set -eu
+          base=https://www.anapaulaamaral.adv.br
+          page=${PAGE:-blog/inss-spprev.html}
+          for attempt in {1..15}; do
+            if curl -fsSL --max-time 10 "$base/$page" | grep -Fq "$base/$page" && curl -fsSL --max-time 10 "$base/blog.html" | grep -Fq "$page" && curl -fsSL --max-time 10 "$base/sitemap.xml" | grep -Fq "$page"; then
+              echo "$base/$page" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 12
+          done
+          exit 1
